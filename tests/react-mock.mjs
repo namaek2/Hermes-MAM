@@ -1,0 +1,11 @@
+const hook = () => { throw new Error('React hook called outside the browser fixture'); };
+export const useState = hook;
+export const useEffect = hook;
+export const useMemo = hook;
+export const useRef = hook;
+export const useCallback = hook;
+export const useSyncExternalStore = hook;
+export const useId = hook;
+export const Fragment = Symbol.for('react.fragment');
+export const createElement = hook;
+export default { useState, useEffect, useMemo, useRef, useCallback, useSyncExternalStore, useId, Fragment, createElement };

@@ -1,0 +1,5 @@
+name: hermes-mam
+label: Hermes MAM (Multi-Account Manager)
+version: 0.1.1
+requires_hermes: ">=1.0.8"
+description: "Hermes MAM (Multi-Account Manager): account and workspace views for Hermes Desktop."
